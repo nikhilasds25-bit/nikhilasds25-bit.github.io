@@ -60,13 +60,15 @@
     .btn-secondary{background:var(--panel)}
     .hero-meta{display:flex;flex-wrap:wrap;gap:9px 17px;color:var(--muted);font-size:.82rem;margin-top:24px}
     .hero-meta span:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--teal);margin:0 8px 2px 0}
-    .profile-shell{position:relative;max-width:370px;margin:0 auto}
-    .profile-shell:before{content:"";position:absolute;inset:-18px 24px 24px -18px;border:1px dashed color-mix(in srgb,var(--blue) 40%,transparent);border-radius:28px;transform:rotate(-5deg)}
-    .profile-card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:12px;box-shadow:var(--shadow);transform:rotate(1deg)}
-    .profile-card img{width:100%;aspect-ratio:4/4.7;object-fit:cover;object-position:center 20%;border-radius:20px}
-    .profile-caption{padding:14px 8px 7px}
-    .profile-caption strong{display:block;font-size:1rem}
-    .profile-caption span{font-size:.82rem;color:var(--muted)}
+    .hero-focus{position:relative;padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}
+    .hero-focus-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:15px;border-bottom:1px solid var(--line)}
+    .hero-focus-top .mono{font-size:.66rem;letter-spacing:.08em;color:var(--muted)}
+    .focus-count{font:500 .66rem "DM Mono",monospace;color:var(--teal)}
+    .hero-focus-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+    .focus-item{min-height:120px;padding:13px;border:1px solid var(--line);border-radius:14px;background:var(--panel-soft)}
+    .focus-number{display:block;font:500 .65rem "DM Mono",monospace;color:var(--teal);margin-bottom:11px}
+    .focus-item strong{display:block;font-size:.85rem;line-height:1.3;margin-bottom:6px}
+    .focus-item span:last-child{display:block;font-size:.72rem;line-height:1.55;color:var(--muted)}
     .proof-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:52px}
     .proof-item{padding:17px 18px;background:var(--panel);border:1px solid var(--line);border-radius:16px}
     .proof-item strong{display:block;font-size:.92rem;margin-bottom:4px}
@@ -142,7 +144,6 @@
     .footer-row a{color:var(--blue);font-weight:700}
     @media(max-width:900px){
       .hero-grid,.featured,.experience-grid{grid-template-columns:1fr}
-      .profile-shell{max-width:310px}
       .proof-strip{grid-template-columns:repeat(2,1fr)}
       .skill-grid{grid-template-columns:repeat(2,1fr)}
     }
@@ -203,12 +204,34 @@
         </div>
         <div class="hero-meta"><span>Thiruvananthapuram, Kerala</span><span>Available immediately</span><span>Open to Bengaluru relocation</span></div>
       </div>
-      <div class="profile-shell">
-        <div class="profile-card">
-          <img src="assets/nikhil-portrait.jpg" alt="Portrait of Nikhil A S" width="480" height="564" fetchpriority="high">
-          <div class="profile-caption"><strong>Nikhil A S</strong><span>Data Science · Applied AI · LLM Engineering</span></div>
+      <aside class="hero-focus" aria-label="Technical focus areas">
+        <div class="hero-focus-top">
+          <span class="mono">TECHNICAL FOCUS</span>
+          <span class="focus-count">04 AREAS</span>
         </div>
-      </div>
+        <div class="hero-focus-grid">
+          <div class="focus-item">
+            <span class="focus-number">01 / ML</span>
+            <strong>Machine Learning</strong>
+            <span>Model development, validation and evaluation.</span>
+          </div>
+          <div class="focus-item">
+            <span class="focus-number">02 / GENAI</span>
+            <strong>LLMs &amp; Agentic AI</strong>
+            <span>RAG, GraphRAG and tool-based workflows.</span>
+          </div>
+          <div class="focus-item">
+            <span class="focus-number">03 / GRAPH</span>
+            <strong>Graph Intelligence</strong>
+            <span>Network analysis, graph learning and temporal systems.</span>
+          </div>
+          <div class="focus-item">
+            <span class="focus-number">04 / BIO-AI</span>
+            <strong>Bio-AI &amp; Multimodal</strong>
+            <span>Molecular modeling, computational biology and computer vision.</span>
+          </div>
+        </div>
+      </aside>
     </div>
     <div class="proof-strip">
       <div class="proof-item"><strong>Professional experience</strong><span>Data Science internship at Travansoft Solutions, working with datasets, SQL, model evaluation and dashboards.</span></div>
